@@ -5,6 +5,9 @@
   Keep links in links.js and all visual styles in style.css.
 */
 const SUMMARIES = {
+
+    "cayley-degree": "Does the Cayley graph of a Boolean function determine its algebraic degree? In dimensions below six, it does. Extending a known six-dimensional example, we construct quadratic and cubic functions with isomorphic Cayley graphs in every dimension at least six. For the standard inner-product function on 2m variables, we show that the possible degrees within its Cayley-isomorphism class are exactly the integers from 2 to ⌊log₂(2m + 2)⌋.",
+  
   "nonlinearity-estimation": "The nonlinearity of a Boolean function measures its distance from the nearest affine Boolean function and is determined by its largest absolute Fourier coefficient. We estimate this coefficient to additive error τ using Õ(1/τ²) oracle queries, independently of the number of variables. An Ω(1/τ²) lower bound establishes optimality up to logarithmic factors. We also give an application to cube testing.",
 
   "sumset-size": "We prove a structural decomposition for sets whose indicator functions have bounded Fourier spectral norm. The decomposition approximates a set using dense subsets of cosets of a low-codimension subspace, with polynomial dependence on the inverse error and nearly linear dependence on the spectral norm. A constructive version gives a polynomial-query algorithm for sumset-size estimation.",
