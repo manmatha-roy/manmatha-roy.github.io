@@ -509,9 +509,9 @@ ol.pubs > li::before {
 
 .pub-venue {
   font-style: normal;
-  font-weight: 400;
+  font-weight: 600;
   font-size: 16.5px;
-  color: var(--text);
+  color: var(--accent);
 }
 
 a.pub-venue {
