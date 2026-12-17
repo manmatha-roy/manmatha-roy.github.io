@@ -14,7 +14,7 @@ const SUMMARIES = {
 
   "near-optimal-testing": "A Boolean function is s-Fourier sparse if its Fourier expansion has at most s nonzero coefficients. We distinguish such functions from those that disagree with every s-Fourier-sparse Boolean function on at least an ε fraction of inputs. Our tester uses Õ(s/ε + 1/ε²) nonadaptive queries, independently of the number of variables. For constant ε, this matches the Ω(s) lower bound up to logarithmic factors.",
 
-  "exact-recovery": "Given oracle access to a real-valued function on the n-dimensional Boolean hypercube with at most k nonzero Fourier coefficients, we recover the locations and values of all these coefficients. Our randomized algorithm uses O(nk) queries and O(nk log k) time. The query complexity is optimal up to constant factors.",
+  "exact-recovery": "We give a simple randomized algorithm that exactly recovers all nonzero Fourier coefficients of a function on the n-dimensional Boolean hypercube with at most k such coefficients. It uses O(nk) oracle queries and runs in O(nk log k) time. The query complexity is optimal up to constant factors, and the running time is within a logarithmic factor of the known lower bound.",
 
   "arithmetic-regularity": "We give a constructive version of Green's arithmetic regularity lemma for finite Abelian groups of constant exponent. Given membership-query access to a set, the algorithm constructs an implicit regular decomposition. Its time and query complexity are independent of the group size and polynomial in the regularity parameters and the associated tower bound. Applications include removing linear configurations and approximately counting systems of Cauchy–Schwarz complexity one.",
 
