@@ -55,11 +55,6 @@ const PAPERS = {
     talk: ""
   },
 
-  "exact-recovery": {
-    paper: "",
-    slides: "",
-    talk: ""
-  },
 
   "arithmetic-regularity": {
     paper: "",
@@ -69,6 +64,14 @@ const PAPERS = {
 
 
   /* --- published --- */
+
+ "exact-recovery": {
+  paper: "https://openreview.net/forum?id=ULMDEqp1vD",
+  slides: "",
+  talk: ""
+ },
+
+   
 
   "distribution-free": {
     paper: "https://openreview.net/forum?id=Yptam5J8AE#discussion",
